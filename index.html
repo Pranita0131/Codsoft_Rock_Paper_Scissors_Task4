@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Showdown - Cosmic Rock Paper Scissors</title>
+    <meta name="description"
+        content="Play the ultimate cosmic Rock Paper Scissors game with stunning visual effects and score tracking.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="stars"></div>
+    <div class="container">
+        <div class="glass-card">
+            <h1>STELLAR SHOWDOWN</h1>
+            <p class="subtitle">Will you dominate the galaxy or fall to the machine?</p>
+
+            <div class="scoreboard">
+                <div class="score-item">
+                    <span class="score-label">You</span>
+                    <span id="user-score" class="score-value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">CPU</span>
+                    <span id="cpu-score" class="score-value">0</span>
+                </div>
+            </div>
+
+            <div class="choices" id="choices-container">
+                <button class="choice-btn" id="rock" aria-label="Choose Rock">
+                    <img src="assets/rock.png" alt="Rock Icon">
+                    <span class="choice-name">ROCK</span>
+                </button>
+                <button class="choice-btn" id="paper" aria-label="Choose Paper">
+                    <img src="assets/paper.png" alt="Paper Icon">
+                    <span class="choice-name">PAPER</span>
+                </button>
+                <button class="choice-btn" id="scissors" aria-label="Choose Scissors">
+                    <img src="assets/scissors.png" alt="Scissors Icon">
+                    <span class="choice-name">SCISSORS</span>
+                </button>
+            </div>
+
+            <div class="result-section" id="result-area">
+                <div class="choices-display">
+                    <div class="display-item">
+                        <img src="" id="user-choice-img" alt="">
+                        <span id="user-choice-text"></span>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="display-item">
+                        <img src="" id="cpu-choice-img" alt="">
+                        <span id="cpu-choice-text"></span>
+                    </div>
+                </div>
+                <div class="winner-text" id="winner-msg">YOU WIN!</div>
+                <button class="reset-btn" id="play-again">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
